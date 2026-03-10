@@ -1,6 +1,6 @@
 # Hello! I'm Smilla 👋
 
-I'm a web developer and graphic designer exploring fullstack and creative projects. Currently in my second year of a Bachelor's degree in Computer Science at [Linneaus University](https://lnu.se/) studying in the web developers program and working as a TA for the course 1DV502- object oriented programming.
+I'm a web developer and graphic designer exploring fullstack and creative projects. Currently in my second year of a Bachelor's degree in Computer Science at [Linneaus University](https://lnu.se/) studying in the web developers program and working as a TA for the course 1DV502- object oriented programming
 🎨 🌷👩🏻‍💻
 
 ## My projects
